@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Neymar The Journey">
+  <rect width="64" height="64" rx="12" fill="#FFD400" />
+  <path d="M14 48V16h6.4l13.1 19.2V16H40v32h-6.2L20.5 28.6V48H14Z" fill="#06070A" />
+  <path d="M43 48V16h6v32h-6Z" fill="#06070A" opacity="0.35" />
+</svg>

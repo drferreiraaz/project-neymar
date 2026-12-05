@@ -1,0 +1,192 @@
+{
+  "alhilal-2023": {
+    "widths": [
+      480,
+      768
+    ],
+    "width": 800,
+    "height": 557,
+    "ratio": 1.4363
+  },
+  "barca-2013-presentation": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1483,
+    "ratio": 1.2947
+  },
+  "barca-2015-action": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1280,
+    "ratio": 1.5
+  },
+  "barca-2015-portrait": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 2272,
+    "ratio": 0.8451
+  },
+  "brazil-2018": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 2880,
+    "ratio": 0.6667
+  },
+  "hero-2026": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1280,
+    "ratio": 1.5
+  },
+  "messi-neymar-2011": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1824,
+    "ratio": 1.0526
+  },
+  "next-2026": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 2880,
+    "ratio": 0.6667
+  },
+  "psg-2017-presentation": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 2880,
+    "ratio": 0.6667
+  },
+  "psg-2017-press": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1280,
+    "ratio": 1.5
+  },
+  "psg-2017-solo": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1578,
+    "height": 2366,
+    "ratio": 0.6669
+  },
+  "psg-2022-mnm": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 4837,
+    "height": 3524,
+    "ratio": 1.3726
+  },
+  "santos-2011-dance": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1280,
+    "height": 2669,
+    "ratio": 0.4796
+  },
+  "santos-2011-libertadores-color": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1280,
+    "height": 1085,
+    "ratio": 1.1797
+  },
+  "santos-2011-libertadores": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1280,
+    "height": 861,
+    "ratio": 1.4866
+  },
+  "santos-2011-training": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1280,
+    "height": 1920,
+    "ratio": 0.6667
+  },
+  "santos-2011-worldcup": {
+    "widths": [
+      480,
+      768,
+      1200,
+      1600
+    ],
+    "width": 1920,
+    "height": 1695,
+    "ratio": 1.1327
+  },
+  "santos-2025-alt": {
+    "widths": [
+      480,
+      768,
+      1200
+    ],
+    "width": 1280,
+    "height": 2002,
+    "ratio": 0.6394
+  }
+}
