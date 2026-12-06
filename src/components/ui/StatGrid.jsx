@@ -60,11 +60,17 @@ function CountUp({ value, animate }) {
   );
 }
 
-export function StatGrid({ stats, accent = "volt", className }) {
+export function StatGrid({
+  stats,
+  accent = "volt",
+  columns = "grid-cols-2",
+  className,
+}) {
   return (
     <dl
       className={cn(
-        "grid grid-cols-2 gap-px overflow-hidden border border-bone/10 bg-bone/10",
+        "grid gap-px overflow-hidden border border-bone/10 bg-bone/10",
+        columns,
         className,
       )}
     >

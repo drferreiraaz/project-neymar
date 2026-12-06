@@ -60,7 +60,8 @@ export function Interlude({ reduced }) {
             <StatGrid
               stats={INTERLUDE.stats}
               accent="pitch"
-              className="mt-10 grid-cols-1 sm:grid-cols-3"
+              columns="grid-cols-1 sm:grid-cols-3"
+              className="mt-10"
             />
 
             <Statement accent="pitch" className="mt-12">

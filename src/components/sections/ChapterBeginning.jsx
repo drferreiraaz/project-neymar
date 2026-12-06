@@ -66,7 +66,7 @@ export function ChapterBeginning({ reduced }) {
                 </div>
               </div>
               <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.2em] text-mist/70">
-                Arquivo visual · Montevidéu, 2011
+                Arquivo visual · 2011
               </p>
             </div>
           </div>
