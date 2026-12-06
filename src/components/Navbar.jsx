@@ -21,6 +21,7 @@ export function Navbar() {
   const menuButtonRef = useRef(null);
   const closeButtonRef = useRef(null);
   const dialogRef = useRef(null);
+  const skipFocusRestoreRef = useRef(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 28);
@@ -32,7 +33,9 @@ export function Navbar() {
   useEffect(() => {
     const desktop = window.matchMedia("(min-width: 1024px)");
     const onDesktopChange = (event) => {
-      if (event.matches) setOpen(false);
+      if (!event.matches) return;
+      skipFocusRestoreRef.current = true;
+      setOpen(false);
     };
     desktop.addEventListener("change", onDesktopChange);
     return () => desktop.removeEventListener("change", onDesktopChange);
@@ -92,11 +95,19 @@ export function Navbar() {
       backgroundElements.forEach((element, index) => {
         if (!previouslyInert[index]) element.removeAttribute("inert");
       });
-      menuButton?.focus();
+      if (skipFocusRestoreRef.current) {
+        skipFocusRestoreRef.current = false;
+      } else {
+        menuButton?.focus();
+      }
     };
   }, [open]);
 
   const close = () => setOpen(false);
+  const closeForNavigation = () => {
+    skipFocusRestoreRef.current = true;
+    setOpen(false);
+  };
 
   return (
     <>
@@ -229,7 +240,7 @@ export function Navbar() {
                 <a
                   key={item.id}
                   href={`#${item.id}`}
-                  onClick={close}
+                  onClick={closeForNavigation}
                   aria-current={isActive ? "true" : undefined}
                   className="group flex items-baseline gap-4 border-b border-bone/10 py-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-volt"
                 >
@@ -263,7 +274,7 @@ export function Navbar() {
           </span>
           <a
             href="#the-next-chapter"
-            onClick={close}
+            onClick={closeForNavigation}
             className="inline-flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.2em] text-volt"
           >
             Próximo capítulo

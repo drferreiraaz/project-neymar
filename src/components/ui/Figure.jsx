@@ -31,7 +31,10 @@ export function Figure({
         )}
       >
         <div
-          className="absolute inset-x-0 -top-[6%] h-[112%] will-change-transform"
+          className={cn(
+            "absolute inset-x-0 -top-[6%] h-[112%]",
+            (parallax || zoom) && "will-change-transform",
+          )}
           data-parallax={parallax ? "" : undefined}
           data-zoom={zoom ? "" : undefined}
         >
